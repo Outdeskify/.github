@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090C11"/>
+      <stop offset="100%" stop-color="#111927"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8F24A"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect x="2" y="2" width="1196" height="316" rx="20" fill="none" stroke="#222C3C" stroke-width="2"/>
+  <rect x="0" y="312" width="1200" height="8" fill="url(#accent)"/>
+  <!-- Outdeskify O-dot mark -->
+  <circle cx="116" cy="154" r="46" fill="none" stroke="#F8FAFC" stroke-width="18"/>
+  <circle cx="164" cy="104" r="12" fill="#B8F24A"/>
+  <!-- Brand typography -->
+  <text x="206" y="148" fill="#F8FAFC" font-family="Space Grotesk, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5">Outdeskify</text>
+  <text x="208" y="196" fill="#B8F24A" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="24" font-weight="600">Makers of Aevumify&#8226;  &#183;  Sovereign Workforce &amp; Operations ERP</text>
+  <text x="208" y="236" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="18">Melbourne, Australia  &#183;  Made for you, to you. #M4U2U  &#183;  aevumify.app</text>
+</svg>
